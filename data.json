@@ -1,10 +1,66 @@
 {
   "publisher": "Tebiz Group",
   "source": "База данных Tebiz Group",
+  "license": "CC-BY-4.0",
   "repo": "tebiz-rynok-alyumosilikatnykh-mikrosfer",
+  "slug": "tebiz-rynok-alyumosilikatnykh-mikrosfer",
   "hub": "Минеральной продукции",
   "title": "Анализ рынка алюмосиликатных микросфер в России",
   "url": "https://tebiz.ru/mi/rynok-alyumosilikatnykh-mikrosfer-v-rossii",
-  "version": "2026.1",
-  "generated_at": "2026-12-28T15:22:46+00:00"
+  "description": "",
+  "version": "2026.2",
+  "generated_at": "2026-12-30T09:00:15+00:00",
+  "market": {
+    "growth_tag": "Растущий",
+    "import_trend": true,
+    "forecast_tag": "Стабильный прогноз",
+    "sector": "",
+    "period": "",
+    "pages": "",
+    "updated": "",
+    "price_rub": 109800,
+    "hs6": [],
+    "okpd2": [],
+    "trends": [],
+    "patterns": [],
+    "sections": [],
+    "signals": [
+      {
+        "fact": "Закрепление режима абсолютного доминирования внутреннего производства над импортными поставками (импортозамещение).",
+        "level": "A",
+        "code": "TRADE_ROLE_SHIFT",
+        "year": 2024
+      },
+      {
+        "fact": "Ускорение сжатия импортного контура при переходе к режиму абсолютной географической концентрации.",
+        "level": "B",
+        "code": "IMPORT_CONCENTRATION",
+        "year": 2024
+      },
+      {
+        "fact": "Смена режима: переход от стагнации/умеренного роста к фазе активной экспортной экспансии.",
+        "level": "B",
+        "code": "TRADE_ROLE_SHIFT",
+        "year": 2024
+      },
+      {
+        "fact": "Устойчивый режим ценовой дефляции в валютном эквиваленте (USD) на фоне волатильности рублевых цен.",
+        "level": "B",
+        "code": "PRICE_DEFLATION_PRESSURE",
+        "year": 2024
+      },
+      {
+        "fact": "Закрепление режима высокой концентрации спроса и каналов сбыта.",
+        "level": "B",
+        "code": "DEMAND_CONCENTRATION",
+        "year": 2024
+      },
+      {
+        "fact": "Географическая асимметрия экспортного контура (концентрация в Сибирском ФО).",
+        "level": "B",
+        "code": "GEOGRAPHY_REALLOCATION",
+        "year": 2024
+      }
+    ]
+  }
 }
