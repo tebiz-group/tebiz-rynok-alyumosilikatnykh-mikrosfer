@@ -8,17 +8,14 @@
   "title": "Анализ рынка алюмосиликатных микросфер в России",
   "url": "https://tebiz.ru/mi/rynok-alyumosilikatnykh-mikrosfer-v-rossii",
   "description": "",
-  "version": "2026.2",
-  "generated_at": "2026-12-30T09:00:15+00:00",
+  "version": "2027.1",
+  "generated_at": "2027-01-02T16:08:48+00:00",
   "market": {
     "growth_tag": "Растущий",
     "import_trend": true,
     "forecast_tag": "Стабильный прогноз",
     "sector": "",
-    "period": "",
-    "pages": "",
     "updated": "",
-    "price_rub": 109800,
     "hs6": [],
     "okpd2": [],
     "trends": [],
@@ -61,6 +58,19 @@
         "code": "GEOGRAPHY_REALLOCATION",
         "year": 2024
       }
-    ]
+    ],
+    "manufacturers": [
+      "АО `СУЭК-КУЗБАСС`",
+      "ООО `ПК `ЭЛИССА`",
+      "ООО `ГРАНУЛА`",
+      "ООО `ФОРЭСФЕРА`",
+      "ООО `ПКФ `СФЕРА`",
+      "ООО `ЦЕНТР`",
+      "ООО `ПК ИНОТЭК`",
+      "ООО `АЛЮМА`",
+      "ООО `УРАЛСФЕРА`"
+    ],
+    "brands": [],
+    "siblings": []
   }
 }
